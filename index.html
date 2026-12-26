@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ user.username }} - Sub Info</title>
+  </head>
+  <body>
+    <div id="root"><div class="boot" role="status"><div class="orb"><i></i><i></i><img src="__SHIELD__" alt=""></div><b>PasarGuard</b><p dir="rtl">در حال آماده‌سازی فضای اختصاصی شما...</p><span></span></div></div>
+    <style>.boot{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:1rem;background:radial-gradient(circle at 50% 40%,#3a1785,#0d0724 70%);color:#f4efff;font-family:Vazirmatn,system-ui,sans-serif;animation:bfade .4s}.orb{position:relative;width:14rem;height:14rem;display:grid;place-items:center}.orb img{width:11rem;animation:bin .8s cubic-bezier(.2,.8,.2,1);mask-image:radial-gradient(closest-side,#000 75%,transparent)}.orb i{position:absolute;inset:3.5rem 0;border:2px solid #c9a4ff55;border-top-color:#c9a4ff;border-radius:50%;animation:bspin 3s linear infinite}.orb i+i{inset:4.5rem 1rem;animation-direction:reverse;animation-duration:2.2s}.boot b{font-size:1.5rem}.boot span{width:10rem;height:4px;border-radius:9px;background:linear-gradient(90deg,transparent,#a54bff,transparent) #ffffff1f no-repeat;background-size:50% 100%;animation:bbar 1.2s linear infinite}@keyframes bfade{from{opacity:0}}@keyframes bin{from{opacity:0;scale:.8}}@keyframes bspin{to{rotate:360deg}}@keyframes bbar{from{background-position:-100% 0}to{background-position:200% 0}}@media (prefers-reduced-motion:reduce){.boot,.boot *{animation:none!important}}</style>
+    <script>
+      try {
+        const obj = {
+          user: {% if user %}{% set user_data = {
+            'id': user.id,
+            'username': user.username,
+            'status': user.status.name if user.status else 'active',
+            'used_traffic': user.used_traffic,
+            'lifetime_used_traffic': user.lifetime_used_traffic,
+            'data_limit': user.data_limit,
+            'data_limit_reset_strategy': user.data_limit_reset_strategy.name if user.data_limit_reset_strategy else 'no_reset',
+            'expire': user.expire.isoformat() if user.expire else None,
+            'on_hold_expire_duration': user.on_hold_expire_duration,
+            'on_hold_timeout': user.on_hold_timeout.isoformat() if user.on_hold_timeout else None,
+            'group_ids': user.group_ids,
+            'created_at': user.created_at.isoformat() if user.created_at else None,
+            'edit_at': user.edit_at.isoformat() if user.edit_at else None,
+            'online_at': user.online_at.isoformat() if user.online_at else None,
+            'proxy_settings': {
+              'vmess': {'id': user.proxy_settings.vmess.id|string} if user.proxy_settings.vmess else None,
+              'vless': {'id': user.proxy_settings.vless.id|string, 'flow': user.proxy_settings.vless.flow.name if user.proxy_settings.vless.flow else None} if user.proxy_settings.vless else None,
+              'trojan': {'password': user.proxy_settings.trojan.password} if user.proxy_settings.trojan else None,
+              'shadowsocks': {'password': user.proxy_settings.shadowsocks.password, 'method': user.proxy_settings.shadowsocks.method.name if user.proxy_settings.shadowsocks.method else None} if user.proxy_settings.shadowsocks else None,
+              'wireguard': {'public_key': user.proxy_settings.wireguard.public_key, 'peer_ips': user.proxy_settings.wireguard.peer_ips} if user.proxy_settings.wireguard else None,
+              'hysteria': {'auth': user.proxy_settings.hysteria.auth|string} if user.proxy_settings.hysteria else None
+            },
+            'next_plan': {
+              'user_template_id': user.next_plan.user_template_id,
+              'data_limit': user.next_plan.data_limit,
+              'expire': user.next_plan.expire,
+              'add_remaining_traffic': user.next_plan.add_remaining_traffic
+            } if user.next_plan else None
+          } %}{{ user_data | tojson | safe }}{% else %}null{% endif %},
+          links: {{ links | tojson | safe }},
+          apps: {% if apps %}{% set apps_data = [] %}{% for app in apps %}{% if app %}{% set download_links_data = [] %}{% for link in app.download_links %}{% if link %}{% set link_dict = {
+            'name': link.name,
+            'url': link.url,
+            'language': link.language
+          } %}{% set _ = download_links_data.append(link_dict) %}{% endif %}{% endfor %}{% set app_dict = {
+            'name': app.name,
+            'icon_url': app.icon_url,
+            'import_url': app.import_url,
+            'description': app.description,
+            'recommended': app.recommended,
+            'platform': app.platform,
+            'download_links': download_links_data
+          } %}{% set _ = apps_data.append(app_dict) %}{% endif %}{% endfor %}{{ apps_data | tojson | safe }}{% else %}null{% endif %},
+        };
+
+        window.__INITIAL_DATA__ = obj;
+      } catch (e) {
+        console.warn("Failed to load initial data:", e);
+        window.__INITIAL_DATA__ = {};
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

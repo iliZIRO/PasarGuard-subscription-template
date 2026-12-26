@@ -1,0 +1,197 @@
+{
+  "brand": {
+    "name": "PasarGuard",
+    "tagline": "抵抗审查"
+  },
+  "dashboard": {
+    "title": "用户仪表板",
+    "loading": "正在加载用户数据...",
+    "error": "加载用户数据时出错"
+  },
+  "userInfo": {
+    "title": "用户信息",
+    "username": "用户名",
+    "status": "状态",
+    "usedTraffic": "已用流量",
+    "expireDate": "到期日期",
+    "lifetimeTraffic": "总流量",
+    "unlimited": "无限制",
+    "noTimeLimit": "无时间限制",
+    "totalLimit": "总限制",
+    "used": "已使用",
+    "lastOnline": "最后在线",
+    "expiryDate": "到期日期",
+    "duration": "时长",
+    "available": "可用",
+    "supportUrl": "支持",
+    "announcement": "公告",
+    "viewAnnouncement": "查看公告"
+  },
+  "config": {
+    "title": "配置链接",
+    "subscriptionLink": "订阅链接"
+  },
+  "usage": {
+    "title": "使用统计",
+    "dataPoints": "总数据点",
+    "error": "加载图表数据时出错",
+    "recentActivity": "最近活动",
+    "totalUsage": "总使用量",
+    "noDataInRange": "所选范围内没有数据"
+  },
+  "common": {
+    "loading": "正在加载...",
+    "error": "发生错误"
+  },
+  "theme": {
+    "toggle": "切换主题",
+    "light": "浅色",
+    "dark": "深色",
+    "system": "系统"
+  },
+  "timeRange": {
+    "1h": "1小时",
+    "12h": "12小时",
+    "24h": "24小时",
+    "7d": "7天",
+    "30d": "30天",
+    "90d": "90天"
+  },
+  "online": "在线",
+  "notConnectedYet": "尚未连接",
+  "expires": "到期时间",
+  "expired": "已过期",
+  "remaining": "剩余流量",
+  "time": {
+    "ago": "前",
+    "second": "秒",
+    "seconds": "秒",
+    "min": "分钟",
+    "mins": "分钟",
+    "hour": "小时",
+    "hours": "小时",
+    "day": "天",
+    "days": "天",
+    "month": "个月",
+    "months": "个月",
+    "year": "年",
+    "years": "年"
+  },
+  "qr": {
+    "title": "二维码",
+    "show": "二维码",
+    "copy": "复制链接",
+    "copied": "已复制！",
+    "close": "关闭",
+    "error": "无法生成二维码",
+    "tooLong": "链接过长，无法生成二维码",
+    "useCopy": "请使用下方的复制按钮",
+    "format": "二维码格式",
+    "config": "配置"
+  },
+  "configActions": {
+    "copyConfig": "复制配置",
+    "copyBase64": "复制 Base64",
+    "downloadWireGuard": "下载 WireGuard",
+    "downloadStarted": "已开始下载",
+    "downloadFailed": "下载配置失败"
+  },
+  "clipboard": {
+    "copied": "已复制到剪贴板！",
+    "failed": "复制失败",
+    "notSupported": "不支持剪贴板"
+  },
+  "status": {
+    "active": "激活",
+    "disabled": "已禁用",
+    "limited": "受限",
+    "expired": "已过期",
+    "on_hold": "暂停"
+  },
+  "apps": {
+    "title": "应用领域",
+    "import": "导入",
+    "download": "下载",
+    "recommended": "推荐",
+    "viewDetails": "详情",
+    "description": "描述",
+    "copyAll": "复制所有配置",
+    "copyAllSuccess": "所有配置已复制！",
+    "currentOS": "您的系统",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "appletv": "Apple TV",
+      "androidtv": "Android TV",
+      "other": "其他"
+    }
+  },
+  "actions": {
+    "download": "下载配置",
+    "refresh": "刷新数据",
+    "refreshed": "数据已刷新"
+  },
+  "ui": {
+    "heading": "您的订阅",
+    "subtitle": "管理连接并查看用量。",
+    "help": "需要帮助？",
+    "helpText": "请联系客服。",
+    "all": "全部",
+    "dashboard": "概览",
+    "connection": "连接"
+  },
+  "catalog": {
+    "released": "发布",
+    "checked": "检查时间",
+    "unchecked": "尚未检查版本",
+    "stale": "上次检查失败",
+    "download": "下载",
+    "page": "官方页面",
+    "settings": "设置",
+    "hiddify": "多协议客户端",
+    "v2rayng": "Android Xray 客户端",
+    "happ-android": "Xray 代理客户端",
+    "happ-ios": "Xray 代理客户端",
+    "v2box": "V2Ray 客户端",
+    "incy": "Xray 客户端"
+  },
+  "neo": {
+    "hello": "您好，",
+    "welcome": "欢迎使用 PasarGuard 订阅",
+    "pass": "您的订阅",
+    "left": "剩余时间",
+    "usage": "使用情况",
+    "info": "订阅详情",
+    "renew": "续订以继续使用",
+    "renewText": "请联系客服续订。",
+    "renewNone": "请联系服务商续订。",
+    "renewBtn": "联系客服续订",
+    "mode": "外观",
+    "modeText": "切换浅色和深色",
+    "noSupport": "未设置客服。",
+    "contact": "联系客服",
+    "quick": "快速访问",
+    "scan": "扫描二维码。"
+  },
+  "fx": {
+    "loading": "加载中",
+    "failed": "数据加载失败。",
+    "empty": "暂无数据。",
+    "retry": "重试",
+    "offline": "网络已断开。",
+    "online": "网络已恢复。"
+  },
+  "updates": {
+    "title": "应用更新",
+    "loading": "加载中…",
+    "noVersion": "版本不可用",
+    "download": "下载",
+    "store": "在 App Store 打开",
+    "page": "打开发布页面",
+    "failed": "无法检查更新",
+    "retry": "重试"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "brand": {
+    "name": "PasarGuard",
+    "tagline": "Censorship Resistant"
+  },
+  "dashboard": {
+    "title": "User Dashboard",
+    "loading": "Loading user data...",
+    "error": "Error loading user data"
+  },
+  "userInfo": {
+    "title": "User Information",
+    "username": "Username",
+    "status": "Status",
+    "usedTraffic": "Used Traffic",
+    "expireDate": "Expire Date",
+    "lifetimeTraffic": "Lifetime Traffic",
+    "unlimited": "Unlimited",
+    "noTimeLimit": "No time limit",
+    "totalLimit": "Total Limit",
+    "used": "Used",
+    "lastOnline": "Last Online",
+    "expiryDate": "Expiry Date",
+    "duration": "Duration",
+    "available": "Available",
+    "supportUrl": "Support",
+    "announcement": "Announcement",
+    "viewAnnouncement": "View Announcement"
+  },
+  "config": {
+    "title": "Configuration Links",
+    "subscriptionLink": "Subscription Link"
+  },
+  "usage": {
+    "title": "Usage Statistics",
+    "dataPoints": "Total Data Points",
+    "error": "Error loading chart data",
+    "recentActivity": "Recent Activity",
+    "totalUsage": "Total Usage",
+    "noDataInRange": "No data for the selected range"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "timeRange": {
+    "1h": "1h",
+    "12h": "12h",
+    "24h": "24h",
+    "7d": "7 days",
+    "30d": "30 days",
+    "90d": "90 days"
+  },
+  "online": "Online",
+  "notConnectedYet": "Not connected yet",
+  "expires": "Expires in",
+  "expired": "Expired",
+  "remaining": "Remaining traffic",
+  "time": {
+    "ago": "ago",
+    "second": "second",
+    "seconds": "seconds",
+    "min": "min",
+    "mins": "mins",
+    "hour": "hour",
+    "hours": "hours",
+    "day": "day",
+    "days": "days",
+    "month": "month",
+    "months": "months",
+    "year": "year",
+    "years": "years"
+  },
+  "qr": {
+    "title": "QR Code",
+    "show": "QR Code",
+    "copy": "Copy Link",
+    "copied": "Copied!",
+    "close": "Close",
+    "error": "Failed to generate QR code",
+    "tooLong": "Link is too long for QR code",
+    "useCopy": "Please use the copy button below",
+    "format": "QR code format",
+    "config": "Config"
+  },
+  "configActions": {
+    "copyConfig": "Copy Config",
+    "copyBase64": "Copy Base64",
+    "downloadWireGuard": "Download WireGuard",
+    "downloadStarted": "Download started",
+    "downloadFailed": "Failed to download config"
+  },
+  "clipboard": {
+    "copied": "Copied to clipboard!",
+    "failed": "Failed to copy",
+    "notSupported": "Clipboard not supported"
+  },
+  "status": {
+    "active": "Active",
+    "disabled": "Disabled",
+    "limited": "Limited",
+    "expired": "Expired",
+    "on_hold": "On Hold"
+  },
+  "apps": {
+    "title": "Applications",
+    "import": "Import",
+    "download": "Download",
+    "recommended": "Recommended",
+    "viewDetails": "Details",
+    "description": "Description",
+    "copyAll": "Copy All Configs",
+    "copyAllSuccess": "All configs copied to clipboard!",
+    "currentOS": "Your OS",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "windows": "Windows",
+      "macos": "macOS",
+      "linux": "Linux",
+      "appletv": "Apple TV",
+      "androidtv": "Android TV",
+      "other": "Other"
+    }
+  },
+  "actions": {
+    "download": "Download configs",
+    "refresh": "Refresh data",
+    "refreshed": "Data refreshed"
+  },
+  "ui": {
+    "heading": "Your subscription",
+    "subtitle": "Manage your connection and track your usage.",
+    "help": "Need help?",
+    "helpText": "Contact support for assistance.",
+    "all": "All",
+    "dashboard": "Dashboard",
+    "connection": "Connection"
+  },
+  "catalog": {
+    "released": "Released",
+    "checked": "Checked",
+    "unchecked": "Version not checked yet",
+    "stale": "last check failed",
+    "download": "Download",
+    "page": "Official page",
+    "settings": "Settings",
+    "hiddify": "Multi-protocol client",
+    "v2rayng": "Xray client for Android",
+    "happ-android": "Xray proxy client",
+    "happ-ios": "Xray proxy client",
+    "v2box": "V2Ray client",
+    "incy": "Xray client"
+  },
+  "neo": {
+    "hello": "Hello,",
+    "welcome": "Welcome to your PasarGuard subscription",
+    "pass": "Your subscription",
+    "left": "Time left",
+    "usage": "Your usage",
+    "info": "Subscription details",
+    "renew": "Renew and stay connected",
+    "renewText": "Contact support to renew.",
+    "renewNone": "Contact your provider to renew.",
+    "renewBtn": "Renew via support",
+    "mode": "Appearance",
+    "modeText": "Switch between light and dark",
+    "noSupport": "Support is not set up.",
+    "contact": "Contact support",
+    "quick": "Quick access",
+    "scan": "Scan the QR code."
+  },
+  "fx": {
+    "loading": "Loading",
+    "failed": "Could not load this data.",
+    "empty": "No data yet.",
+    "retry": "Try again",
+    "offline": "You are offline.",
+    "online": "Back online."
+  },
+  "updates": {
+    "title": "App updates",
+    "loading": "Loading…",
+    "noVersion": "Version unavailable",
+    "download": "Download",
+    "store": "Open in App Store",
+    "page": "Open releases page",
+    "failed": "Could not check for updates",
+    "retry": "Try again"
+  }
+}
