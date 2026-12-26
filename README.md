@@ -37,11 +37,11 @@
 
 **نمای دسکتاپ**
 
-![پیش‌نمایش نسخه دسکتاپ](screenshots/desktop-preview.webp)
+<p align="center"><img src="screenshots/desktop-preview.webp" alt="پیش‌نمایش نسخه دسکتاپ" width="720"></p>
 
 **نمای موبایل**
 
-![پیش‌نمایش نسخه موبایل](screenshots/mobile-preview.webp)
+<p align="center"><img src="screenshots/mobile-preview.webp" alt="پیش‌نمایش نسخه موبایل" width="320"></p>
 
 ### 🚀 نصب روی سرور PasarGuard
 
@@ -163,11 +163,11 @@ This repository is an independently redesigned and enhanced version of [PasarGua
 
 **Desktop preview**
 
-![Desktop preview](screenshots/desktop-preview.webp)
+<p align="center"><img src="screenshots/desktop-preview.webp" alt="Desktop preview" width="720"></p>
 
 **Mobile preview**
 
-![Mobile preview](screenshots/mobile-preview.webp)
+<p align="center"><img src="screenshots/mobile-preview.webp" alt="Mobile preview" width="320"></p>
 
 ### 🚀 Install on a PasarGuard server
 
