@@ -1,22 +1,30 @@
-# PasarGuard subscription-template — by ZIRO
+# قالب صفحه اشتراک PasarGuard — ساخته‌شده توسط ZIRO
+# PasarGuard Subscription Template — Crafted by ZIRO
 
-A community modification of [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template), redesigned and maintained by **ZIRO**. Original project credit remains with its respective authors. This is an independent, unofficial project and is not affiliated with or endorsed by PasarGuard.
+[فارسی](#فارسی) | [English](#english)
 
-Creator: **ZIRO** · Telegram: [@ili_mizo](https://t.me/ili_mizo)
+<a id="فارسی"></a>
+## 🇮🇷 معرفی
 
-## Overview
+این مخزن نسخه‌ای بازطراحی‌شده و توسعه‌یافته از پروژهٔ [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template) است که توسط **ZIRO** نگهداری می‌شود. اعتبار پروژهٔ اصلی متعلق به نویسندگان آن است. این پروژه یک نسخهٔ مستقل و غیررسمی است و وابستگی، همکاری یا تأیید رسمی از سوی تیم PasarGuard ندارد.
 
-- Persian, English, Russian, and Chinese interfaces; RTL/LTR support.
-- Dark and light themes with responsive layouts.
-- Application cards for Android, iOS, and Windows.
-- Release metadata is retrieved from the listed upstream project or official App Store listing at runtime.
-- Stable GitHub releases are preferred; drafts and prereleases are excluded.
-- Release metadata is cached locally, with the last valid result retained when an upstream request fails.
-- Windows download selection supports x64 and ARM64 when the upstream release provides matching assets.
+**سازنده و توسعه‌دهنده:** ZIRO  
+**تلگرام:** [@ili_mizo](https://t.me/ili_mizo)
 
-## Applications and official sources
+### ✨ امکانات
 
-| Platform | Application | Source |
+- پشتیبانی از چهار زبان فارسی، انگلیسی، روسی و چینی
+- پشتیبانی کامل از چیدمان راست‌چین (RTL) و چپ‌چین (LTR)
+- پوستهٔ روشن و تاریک با طراحی واکنش‌گرا
+- نمایش برنامه‌های موردنیاز برای اندروید، iOS و ویندوز
+- دریافت اطلاعات نسخه‌ها از مخازن رسمی برنامه‌ها و فروشگاه رسمی App Store
+- نمایش نسخه‌های پایدار گیت‌هاب و نادیده‌گرفتن نسخه‌های آزمایشی و پیش‌نویس‌ها
+- ذخیرهٔ اطلاعات نسخه‌ها و حفظ آخرین اطلاعات معتبر هنگام اختلال در سرویس منبع
+- انتخاب فایل دانلود متناسب با معماری x64 و ARM64 ویندوز، در صورت ارائهٔ فایل مربوطه
+
+### 📱 برنامه‌های پشتیبانی‌شده
+
+| سیستم‌عامل | برنامه | منبع رسمی |
 | --- | --- | --- |
 | Android | v2rayNG | https://github.com/2dust/v2rayNG |
 | Android | Happ | https://github.com/Happ-proxy/happ-android |
@@ -25,47 +33,222 @@ Creator: **ZIRO** · Telegram: [@ili_mizo](https://t.me/ili_mizo)
 | Windows | v2RayTun | https://github.com/LXST-CODE/v2RayTun |
 | Windows | Happ Desktop | https://github.com/Happ-proxy/happ-desktop |
 
-## Installation
+### 🖼️ پیش‌نمایش
 
-This template is intended to be deployed alongside a compatible PasarGuard panel. Review `deploy.sh` and the panel's current template integration instructions before running deployment commands. The deployment script may require root access and Docker on the panel server.
+**نمای دسکتاپ**
 
-To obtain this repository after it has been created under your GitHub account, clone `subscription-template` from that account and follow the deployment instructions for your panel version. Do not use the upstream repository URL as the clone URL for this modified copy.
+![پیش‌نمایش نسخه دسکتاپ](screenshots/desktop-preview.webp)
 
-Supported language codes: `fa`, `en`, `ru`, `zh`.
+**نمای موبایل**
 
-## Development
+![پیش‌نمایش نسخه موبایل](screenshots/mobile-preview.webp)
 
-Requires Node.js and Bun compatible with the lockfile. From the project root:
+### 🚀 نصب روی سرور PasarGuard
 
-```bash
+این قالب برای نصب روی سروری طراحی شده است که نسخه‌ای سازگار از پنل PasarGuard روی آن اجرا می‌شود. دستور زبان موردنظر را با دسترسی **root** و مستقیماً روی سرور PasarGuard اجرا کنید.
+
+#### 🇮🇷 نصب نسخهٔ فارسی
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang fa'
+~~~
+
+#### 🇬🇧 نصب نسخهٔ انگلیسی
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang en'
+~~~
+
+#### 🇷🇺 نصب نسخهٔ روسی
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang ru'
+~~~
+
+#### 🇨🇳 نصب نسخهٔ چینی
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang zh'
+~~~
+
+#### پیش‌نیازها و نکات مهم
+
+- دستور نصب باید روی سرور اصلی PasarGuard اجرا شود و دسترسی کاربر **root** الزامی است.
+- ابزارهای **curl** و **tar** و همچنین Docker باید نصب باشند.
+- دستور **pasarguard** باید در دسترس باشد.
+- مسیر پیش‌فرض فایل تنظیمات پنل: /opt/pasarguard/.env
+- مسیر پیش‌فرض قالب‌ها: /var/lib/pasarguard/templates
+- اگر نصب PasarGuard شما از مسیرهای سفارشی یا ساختار متفاوتی استفاده می‌کند، پیش از اجرا فایل deploy.sh را بررسی و متناسب با سرور خود تنظیم کنید.
+
+#### بازگشت به نسخهٔ قبلی (Rollback)
+
+نسخه‌های پشتیبان در مسیر /root/ziro-backups ذخیره می‌شوند. برای بازگردانی، مخزن را دریافت کنید و از داخل پوشهٔ پروژه با دسترسی root اجرا کنید:
+
+~~~bash
+bash deploy.sh --rollback
+~~~
+
+### 🧑‍💻 توسعه و اجرای پروژه
+
+برای توسعه به Node.js، نسخه‌ای سازگار از Bun و Python 3 نیاز دارید. دستورات زیر را در مسیر اصلی پروژه اجرا کنید:
+
+~~~bash
 bun install --frozen-lockfile
 bun run test
 bun run lint
 bun run build
-```
+~~~
 
-The build runs TypeScript project checks, Vite production bundling, and `scripts/postbuild.py`. Python 3 is required for the post-build step.
+فرآیند ساخت شامل بررسی TypeScript، ساخت نسخهٔ نهایی با Vite و اجرای اسکریپت scripts/postbuild.py است.
 
-## Configuration and privacy
+### ⚙️ تنظیمات و حریم خصوصی
 
-See `.env.example` for supported build-time defaults. Panel-provided support details, subscription data, and announcements are read through the existing panel integration. The visitor's browser contacts GitHub's public API/raw-content endpoints for release metadata and Apple's iTunes lookup service for App Store version/artwork metadata.
+تنظیمات پیش‌فرض زمان ساخت در فایل .env.example قرار دارد. اطلاعات پشتیبانی، داده‌های اشتراک و اطلاعیه‌ها از طریق اتصال موجود پنل خوانده می‌شوند.
 
-## Troubleshooting
+مرورگر بازدیدکننده برای دریافت اطلاعات نسخه‌ها با API عمومی گیت‌هاب و برای دریافت اطلاعات نسخه و تصویر برنامه‌های iOS با سرویس جست‌وجوی iTunes اپل ارتباط برقرار می‌کند.
 
-- If a release lookup fails, the card retains its last valid cached link and offers a retry.
-- If no release asset is available, the card links to the corresponding official release page.
-- If the page does not update after deployment, verify the panel's template configuration and restart/reload the panel according to its official documentation.
+### 🛠️ رفع مشکلات رایج
 
-## Attribution and licensing
+- اگر دریافت اطلاعات نسخه با خطا مواجه شود، آخرین لینک معتبر ذخیره‌شده نمایش داده می‌شود و امکان تلاش مجدد وجود دارد.
+- اگر برای یک نسخه فایل نصب مستقیمی وجود نداشته باشد، لینک صفحهٔ رسمی انتشار همان برنامه نمایش داده می‌شود.
+- اگر پس از نصب، صفحهٔ جدید نمایش داده نشد، تنظیمات قالب در پنل را بررسی کنید و مطابق مستندات رسمی PasarGuard پنل را راه‌اندازی مجدد یا بارگذاری کنید.
 
-This repository is a community modification of [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template). The maintainer of this modification reports that the upstream maintainers have confirmed that public publication of the modified project is acceptable. The inspected upstream repository did not include a license file, and this project does not claim or introduce a new license. Original project notices and attribution are retained. For licensing terms covering reuse, modification, and redistribution, refer to the upstream maintainers and any license they may publish.
+### 🤍 سازنده و قدردانی
 
-## Screenshots / پیش‌نمایش تصاویر
+این پروژه بازطراحی و توسعهٔ مستقل قالب اشتراک PasarGuard توسط **ZIRO** است. حقوق و اعتبار پروژهٔ اصلی متعلق به نویسندگان آن باقی می‌ماند.
 
-### Desktop / دسکتاپ
+**THE TEMPLE IS CRAFTED WITH 🤍 BY ZIRO**
+
+تلگرام سازنده: [@ili_mizo](https://t.me/ili_mizo)
+
+### 📄 مجوز و شرایط استفاده
+
+این مخزن نسخه‌ای تغییریافته از [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template) است. طبق اعلام نگهدارندهٔ این نسخه، انتشار عمومی پروژهٔ تغییریافته با موافقت تیم پروژهٔ اصلی انجام می‌شود.
+
+در مخزن اصلیِ بررسی‌شده، فایل مجوزی (LICENSE) وجود نداشت؛ بنابراین این مخزن نیز مجوز جدیدی برای پروژه تعریف یا ادعا نمی‌کند. اعلان‌ها و ارجاعات مربوط به پروژهٔ اصلی حفظ شده‌اند. برای اطلاع از شرایط دقیق استفادهٔ مجدد، تغییر و بازنشر، به نویسندگان پروژهٔ اصلی و هرگونه مجوزی که منتشر می‌کنند مراجعه کنید.
+
+---
+
+<a id="english"></a>
+## 🇬🇧 English
+
+This repository is an independently redesigned and enhanced version of [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template), maintained by **ZIRO**. Credit for the original project remains with its authors. This is an unofficial community project and is not affiliated with, endorsed by, or officially connected to the PasarGuard team.
+
+**Created and maintained by:** ZIRO  
+**Telegram:** [@ili_mizo](https://t.me/ili_mizo)
+
+### ✨ Features
+
+- Four interface languages: Persian, English, Russian, and Chinese
+- Full right-to-left (RTL) and left-to-right (LTR) layout support
+- Responsive light and dark themes
+- App recommendations for Android, iOS, and Windows
+- Release information from official app repositories and the official App Store
+- Stable GitHub releases only; prereleases and drafts are excluded
+- Cached release metadata with the last known valid result retained during temporary upstream outages
+- Windows download selection for x64 and ARM64 when matching assets are available
+
+### 📱 Supported applications
+
+| Platform | Application | Official source |
+| --- | --- | --- |
+| Android | v2rayNG | https://github.com/2dust/v2rayNG |
+| Android | Happ | https://github.com/Happ-proxy/happ-android |
+| iOS | V2Box | https://apps.apple.com/app/id6446814690 |
+| iOS | Happ | https://apps.apple.com/app/id6504287215 |
+| Windows | v2RayTun | https://github.com/LXST-CODE/v2RayTun |
+| Windows | Happ Desktop | https://github.com/Happ-proxy/happ-desktop |
+
+### 🖼️ Screenshots
+
+**Desktop preview**
 
 ![Desktop preview](screenshots/desktop-preview.webp)
 
-### Mobile / موبایل
+**Mobile preview**
 
 ![Mobile preview](screenshots/mobile-preview.webp)
+
+### 🚀 Install on a PasarGuard server
+
+This template is intended for a server running a compatible version of the PasarGuard panel. Run the command for your preferred language directly on your PasarGuard server as **root**.
+
+#### 🇮🇷 Install the Persian version
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang fa'
+~~~
+
+#### 🇬🇧 Install the English version
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang en'
+~~~
+
+#### 🇷🇺 Install the Russian version
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang ru'
+~~~
+
+#### 🇨🇳 Install the Chinese version
+
+~~~bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang zh'
+~~~
+
+#### Requirements and notes
+
+- Run the installer on the PasarGuard host. Root access is required.
+- **curl**, **tar**, and Docker must be installed.
+- The **pasarguard** command must be available.
+- Default panel environment file: /opt/pasarguard/.env
+- Default templates directory: /var/lib/pasarguard/templates
+- If your PasarGuard installation uses custom paths or a different layout, review and adjust deploy.sh before running it.
+
+#### Rollback
+
+Backups are stored in /root/ziro-backups. To restore the previous version, download the repository and run this command from the project directory as root:
+
+~~~bash
+bash deploy.sh --rollback
+~~~
+
+### 🧑‍💻 Development
+
+Development requires Node.js, a compatible Bun version, and Python 3. Run these commands from the project root:
+
+~~~bash
+bun install --frozen-lockfile
+bun run test
+bun run lint
+bun run build
+~~~
+
+The build process includes TypeScript checks, a production build with Vite, and the scripts/postbuild.py script.
+
+### ⚙️ Configuration and privacy
+
+Default build-time settings are provided in .env.example. Support details, subscription data, and announcements are read through the existing panel integration.
+
+The visitor's browser communicates with the public GitHub API for release information and Apple's iTunes Search service for iOS app information and artwork.
+
+### 🛠️ Troubleshooting
+
+- If release information cannot be fetched, the last valid cached link is shown and a retry is available.
+- If a release has no direct installer asset, the official release page is shown instead.
+- If the new page does not appear after installation, check the panel's template settings and restart or reload the panel according to the official PasarGuard documentation.
+
+### 🤍 Credits
+
+This is an independent redesign and extension of the PasarGuard subscription template by **ZIRO**. All credit for the original project remains with its respective authors.
+
+**THE TEMPLE IS CRAFTED WITH 🤍 BY ZIRO**
+
+Creator's Telegram: [@ili_mizo](https://t.me/ili_mizo)
+
+### 📄 License and usage
+
+This repository is a modified version of [PasarGuard/subscription-template](https://github.com/PasarGuard/subscription-template). According to the maintainer of this fork, public release of the modified project is made with the original project's team's consent.
+
+The reviewed upstream repository did not contain a LICENSE file. Therefore, this repository does not claim or introduce a new license. Original notices and attributions are retained. For exact terms covering reuse, modification, and redistribution, refer to the original authors and any license they publish.
