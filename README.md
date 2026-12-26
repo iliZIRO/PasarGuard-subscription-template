@@ -27,9 +27,31 @@ Creator: **ZIRO** · Telegram: [@ili_mizo](https://t.me/ili_mizo)
 
 ## Installation
 
-This template is intended to be deployed alongside a compatible PasarGuard panel. Review `deploy.sh` and the panel's current template integration instructions before running deployment commands. The deployment script may require root access and Docker on the panel server.
+This template is intended to be deployed on the server running a compatible PasarGuard panel.
 
-To obtain this repository after it has been created under your GitHub account, clone `subscription-template` from that account and follow the deployment instructions for your panel version. Do not use the upstream repository URL as the clone URL for this modified copy.
+### Quick install (one line)
+
+Run this command as **root on your PasarGuard server**:
+
+```bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh"'
+```
+
+The installer downloads the latest `main` branch, builds the template, backs up the existing subscription page and panel environment file, installs the new page, and restarts PasarGuard. In an interactive terminal, it asks you to select the language; in a non-interactive run, Persian (`fa`) is used by default.
+
+To install in English without the language prompt, use:
+
+```bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang en'
+```
+
+**Requirements:** Run this on the actual PasarGuard host as root. The default installer expects `curl`, `tar`, Docker, the `pasarguard` command, and the panel environment file at `/opt/pasarguard/.env`. It uses the default template directory `/var/lib/pasarguard/templates`; if your PasarGuard installation uses custom paths or a different deployment layout, review and adjust `deploy.sh` before running it.
+
+The installer creates a backup under `/root/ziro-backups`. To roll back, download the repository and run `bash deploy.sh --rollback` from its directory as root.
+
+### Manual installation
+
+Review `deploy.sh` and the panel's current template integration instructions before deploying manually. Do not use the upstream repository URL as the clone URL for this modified copy.
 
 Supported language codes: `fa`, `en`, `ru`, `zh`.
 
