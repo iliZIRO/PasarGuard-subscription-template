@@ -35,22 +35,30 @@
 
 این قالب برای نصب روی سروری طراحی شده است که نسخه‌ای سازگار از پنل PasarGuard روی آن اجرا می‌شود.
 
-### نصب سریع با یک دستور
+هر دستور، قالب را با زبان مشخص‌شده نصب می‌کند. دستورها را با دسترسی **root** و مستقیماً روی سرور PasarGuard اجرا کنید.
 
-دستور زیر را با دسترسی **root**، مستقیماً روی سرور PasarGuard اجرا کنید:
+### 🇮🇷 نصب نسخهٔ فارسی
 
 ```bash
-bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh"'
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang fa'
 ```
 
-اسکریپت نصب، آخرین نسخهٔ شاخهٔ `main` را دریافت می‌کند، قالب را می‌سازد، از صفحهٔ اشتراک فعلی و فایل تنظیمات پنل نسخهٔ پشتیبان می‌گیرد، قالب جدید را نصب می‌کند و در پایان PasarGuard را راه‌اندازی مجدد می‌کند.
-
-در اجرای تعاملی، زبان موردنظر از شما پرسیده می‌شود. در اجرای غیرتعاملی، زبان فارسی (`fa`) به‌صورت پیش‌فرض انتخاب می‌شود.
-
-**نصب مستقیم با زبان انگلیسی:**
+### 🇬🇧 نصب نسخهٔ انگلیسی
 
 ```bash
 bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang en'
+```
+
+### 🇷🇺 نصب نسخهٔ روسی
+
+```bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang ru'
+```
+
+### 🇨🇳 نصب نسخهٔ چینی
+
+```bash
+bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://github.com/iliZIRO/PasarGuard-subscription-template/archive/refs/heads/main.tar.gz | tar -xz -C "$d"; bash "$d/PasarGuard-subscription-template-main/deploy.sh" --lang zh'
 ```
 
 ### پیش‌نیازها و نکات مهم
@@ -75,8 +83,6 @@ bash -c 'set -e; d=$(mktemp -d); trap "rm -rf \"$d\"" EXIT; curl -fsSL https://g
 ```bash
 bash deploy.sh --rollback
 ```
-
-زبان‌های پشتیبانی‌شده: `fa`، `en`، `ru` و `zh`.
 
 ---
 
